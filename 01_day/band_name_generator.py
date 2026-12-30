@@ -1,3 +1,6 @@
-city = input("City you was born?: ")
-petName = input("Name of your firts pet?: ")
-print("\nBand name: " + city + " " + petName)
+print("Welcome to the Band Name Generator.")
+
+city = input("Enter City you grow up in?: \n")
+petName = input("Enter name of your firts pet?: \n")
+print("\nYour band name could be: " + city + " " + petName)
+
